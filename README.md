@@ -7,7 +7,11 @@ Bot do Telegram que baixa vídeos a partir de links do TikTok, Instagram e YouTu
 ## Requisitos
 
 - Python 3.10 ou superior
+- [Deno](https://deno.com/), necessário para baixar vídeos do YouTube com `yt-dlp`. No Windows, instale com `winget install DenoLand.Deno`.
+- FFmpeg, opcional, para juntar faixas separadas de vídeo e áudio. No Windows, instale com `winget install ffmpeg`.
 - Um bot do Telegram e o token fornecido pelo [@BotFather](https://t.me/BotFather)
+
+O `requirements.txt` instala os pacotes Python do projeto. Deno e FFmpeg são programas externos e precisam ser instalados separadamente.
 
 ## Instalação
 
